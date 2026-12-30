@@ -1,4 +1,4 @@
-# List for **iptv.org stream China CGTN**(Rollback)
+# List for **iptv.org stream China CGTN**
 
 > M3U: [o_s_cn_cgtn.m3u](/o_s_cn_cgtn.m3u), TXT: [o_s_cn_cgtn.txt](/txt/o_s_cn_cgtn.txt)
 
@@ -17,4 +17,4 @@
 | 11 | Close-Up China (1080p) | CCTV+ | <https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8> |
 | 12 | Discovering China (1080p) | CCTV+ | <https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8> |
 
-Updated at **Wed Dec 30 2026 13:44:48 GMT+0000 (Coordinated Universal Time)**
+Updated at **Wed Dec 30 2026 20:34:00 GMT+0000 (Coordinated Universal Time)**
